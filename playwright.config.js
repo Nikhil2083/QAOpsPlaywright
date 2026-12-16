@@ -32,7 +32,7 @@ export default defineConfig({
     browserName:'chromium',
     headless: false,
     viewport: null,
-    screenshot: 'on',
+    screenshot: 'only-on-failure',
     trace: 'retain-on-failure', // on/off/retain-on-failure options are used in it
     launchOptions: {
     args: ['--start-maximized'],
