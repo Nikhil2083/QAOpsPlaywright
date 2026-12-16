@@ -55,6 +55,7 @@ customtest('@web Client App login', async ({page,testDataForOrder})=>
      const cartPage = poManager.getCartPage();
      await cartPage.VerifyProductIsDisplayed(testDataForOrder.productName);
      await cartPage.Checkout();
+     //this is for testing perpose comment ignore it
  
  });
  
