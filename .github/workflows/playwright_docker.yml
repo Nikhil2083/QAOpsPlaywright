@@ -35,6 +35,9 @@ jobs:
         run: npx playwright install --with-deps
 
       - name: Run Playwright tests (shard)
+        env:
+          CI: true
+          HEADLESS: true
         run: >
           npx playwright test
           --config=playwright.config.js

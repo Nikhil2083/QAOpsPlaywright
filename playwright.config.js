@@ -30,8 +30,8 @@ export default defineConfig({
     actionTimeout: 10 * 1000,
     navigationTimeout: 30 * 1000,
     browserName:'chromium',
-    headless: false,
-    viewport: null,
+    headless: process.env.CI === 'true' || process.env.HEADLESS === 'true',
+    viewport: process.env.CI === 'true' ? { width: 1280, height: 720 } : null,
     screenshot: 'only-on-failure',
     trace: 'retain-on-failure', // on/off/retain-on-failure options are used in it
     launchOptions: {

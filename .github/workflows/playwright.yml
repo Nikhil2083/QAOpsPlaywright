@@ -1,17 +1,16 @@
+name: Azure Playwright and Cucumber Tests
 
-name: Playwright Tests
-
-# on:
-#   push:
-#     branches: [main, master]
-#   pull_request:
-#     branches: [main, master]
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+    branches: [main, master]
 
 jobs:
   test:
     timeout-minutes: 60
     runs-on: ubuntu-latest
- 
+
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -24,20 +23,46 @@ jobs:
       - name: Install dependencies
         run: npm ci
 
+      - name: Install Playwright browsers
+        run: npx playwright install --with-deps chromium
+
       - name: Azure Login
         uses: azure/login@v3
         with:
           creds: ${{ secrets.AZURE_CREDENTIALS }}
 
-      - name: Run Playwright tests
+      - name: Run Playwright tests on Azure Playwright Service
         env:
+          CI: true
+          HEADLESS: true
           PLAYWRIGHT_SERVICE_URL: ${{ vars.PLAYWRIGHT_SERVICE_URL }}
         run: npx playwright test --config=playwright.service.config.js --workers=4
+
+      - name: Run Cucumber BDD tests
+        env:
+          CI: true
+          HEADLESS: true
+        run: npm run bdd
+
+      - name: Generate Cucumber Allure report
+        if: always()
+        run: npx allure generate allure-results --clean -o allure-report
 
       - name: Upload Playwright report
         uses: actions/upload-artifact@v4
         if: ${{ !cancelled() }}
         with:
-          name: playwright-report
+          name: azure-playwright-report
           path: playwright-report/
           retention-days: 30
+
+      - name: Upload Cucumber Allure report
+        uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: azure-cucumber-allure-report
+          path: |
+            allure-results/
+            allure-report/
+          retention-days: 30
+          if-no-files-found: ignore
