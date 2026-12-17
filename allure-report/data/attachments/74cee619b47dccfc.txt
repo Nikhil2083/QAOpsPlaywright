@@ -1,3 +1,0 @@
-[ 'ADIDAS ORIGINAL', 'ZARA COAT 3', 'iphone 13 pro' ]
- | 6b195376f1e24e33a3ee8217 | 
-clicked for this order id:   | 6b195376f1e24e33a3ee8217 | 

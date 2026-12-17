@@ -1,6 +1,0 @@
-eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2YWQ5Y2I5NGE5MGE0MTlhYTgyMGU1MTgiLCJ1c2VyRW1haWwiOiJuaWtoaWxndXJhdm5raWwxQGdtYWlsLmNvbSIsInVzZXJNb2JpbGUiOjg4ODgzMjIwODMsInVzZXJSb2xlIjoiY3VzdG9tZXIiLCJpYXQiOjE3OTY4MjE3MTQsImV4cCI6MTgyODM3OTMxNH0.r2R1YKKkvn0Qrf-JM6m7m8SX0FyDUr3H5xGDRi6_zrE
-{
-  orders: [ '6b1952d2f1e24e33a3ee7fca' ],
-  productOrderId: [ '6960eac0c941646b7a8b3e68' ],
-  message: 'Order Placed Successfully'
-}

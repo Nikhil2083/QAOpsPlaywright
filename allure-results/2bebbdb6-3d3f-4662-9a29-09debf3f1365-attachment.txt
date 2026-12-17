@@ -1,7 +1,0 @@
-eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2YWQ5Y2I5NGE5MGE0MTlhYTgyMGU1MTgiLCJ1c2VyRW1haWwiOiJuaWtoaWxndXJhdm5raWwxQGdtYWlsLmNvbSIsInVzZXJNb2JpbGUiOjg4ODgzMjIwODMsInVzZXJSb2xlIjoiY3VzdG9tZXIiLCJpYXQiOjE3OTY4MjE3OTIsImV4cCI6MTgyODM3OTM5Mn0.96HdJsw29G9kOwDH5v3AeqNd1m2zg4-3Q0uMa-e_FYA
-{
-  orders: [ '6b195321f1e24e33a3ee80de' ],
-  productOrderId: [ '6960eac0c941646b7a8b3e68' ],
-  message: 'Order Placed Successfully'
-}
-ADIDAS ORIGINAL

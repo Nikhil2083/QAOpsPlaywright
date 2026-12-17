@@ -1,2 +1,0 @@
-[ 'ADIDAS ORIGINAL', 'ZARA COAT 3', 'iphone 13 pro' ]
- | 6b1952eff1e24e33a3ee800f | 
