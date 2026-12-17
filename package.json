@@ -13,7 +13,7 @@
     "APITests": "npx playwright test --grep \"@API\"",
     "regression": "npx playwright test",
     "SafariNewConfig": "npx playwright test --config playwright.config1.js --project=safari",
-    "clean:allure": "powershell -NoProfile -Command \"Remove-Item allure-results,allure-report -Recurse -Force -ErrorAction SilentlyContinue\"",
+    "clean:allure": "node -e \"require('fs').rmSync('allure-results',{recursive:true,force:true}); require('fs').rmSync('allure-report',{recursive:true,force:true})\"",
     "bdd": "npm run clean:allure && npx cucumber-js features/*.feature --require features/support/hooks.js --require features/step_definitions/*.js --format allure-cucumberjs/reporter",
     "bdd:ecommerce": "npx cucumber-js features/Ecommerce.feature --require features/support/hooks.js --require features/step_definitions/*.js --format allure-cucumberjs/reporter",
     "bdd:login": "npx cucumber-js features/Login.feature --require features/support/hooks.js --require features/step_definitions/*.js --format allure-cucumberjs/reporter",
